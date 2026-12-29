@@ -1,0 +1,44 @@
+{
+ "slug": "west-bengal-civil-defence",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "emergency",
+  "local"
+ ],
+ "title": "West Bengal signs up its hams to train civil defence staff",
+ "summary": "The state's civil defence department and the West Bengal Radio Club agreed in October to train more people for emergency radio work.",
+ "source": "UNI and IANS",
+ "source_date": "9 October 2026",
+ "links": [
+  [
+   "UNI report",
+   "https://www.uniindia.com/east-india/disaster-wb-communication-radio-club-mou/208746"
+  ],
+  [
+   "IANS report",
+   "https://www.socialnews.xyz/2026/10/09/bengal-civil-defence-dept-signs-mou-with-amateur-radio-club-to-train-volunteers/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "Across the Bay of Bengal, a state government has put its working relationship with radio amateurs in writing."
+  },
+  {
+   "p": "On 9 October 2026, West Bengal's Disaster Management and Civil Defence Department signed an agreement with the West Bengal Radio Club, VU2WB. UNI described it as the first of its kind in India."
+  },
+  {
+   "h": "What was agreed"
+  },
+  {
+   "p": "The club will help train civil defence personnel and prepare them for the licence exam. Its experts will also follow their progress as they learn to set up stations in remote places. UNI reports plans for amateur stations in every district of the state."
+  },
+  {
+   "h": "Why it matters here"
+  },
+  {
+   "p": "After Cyclone Ditwah, the Radio Society of Sri Lanka recommended a formal agreement of its own with the Disaster Management Centre. West Bengal is a nearby example of what one can cover."
+  }
+ ],
+ "order": 3
+}

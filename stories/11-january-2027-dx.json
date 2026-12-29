@@ -1,0 +1,73 @@
+{
+ "slug": "january-2027-dx",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "upcoming"
+ ],
+ "title": "Coming up: DX to listen for in January",
+ "summary": "Andaman, Palau, Micronesia, Cocos and Christmas Island are all on the January list, along with several Pacific stations.",
+ "source": "NG3K and DX India Foundation",
+ "source_date": "29 December 2026",
+ "links": [
+  [
+   "Announced DX Operations",
+   "https://www.ng3k.com/misc/adxo.html"
+  ],
+  [
+   "DX India Foundation: VU4DX press release",
+   "https://www.dxindia.in/press-release-vu4dx-update.html"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "January has a good run of island stations around the Indian Ocean and the Pacific, and one of them is close to home."
+  },
+  {
+   "p": "VU4DX will be on the air from Port Blair in the Andaman Islands from 9 to 17 January. The Indian team moved the trip from December. It plans three HF stations, with extra effort on 40, 80 and 160 metres, and has room for four young operators aged 18 to 25."
+  },
+  {
+   "h": "Dates announced so far"
+  },
+  {
+   "steps": [
+    [
+     "Until 8 January",
+     "Seychelles, S79/OL1T: 160 to 10 m, CW, SSB and digital"
+    ],
+    [
+     "2 to 6 January",
+     "Wallis and Futuna, FW/OE3GEA: HF, CW"
+    ],
+    [
+     "6 to 31 January",
+     "Minami Torishima, JG8NQJ/JD1: HF, mainly CW"
+    ],
+    [
+     "7 to 14 January",
+     "Palau, T88RU, T88SM and T88HS: 160 to 6 m, CW, SSB and FT8"
+    ],
+    [
+     "9 to 17 January",
+     "Andaman Islands, VU4DX: 160 to 6 m, CW, SSB and FT8"
+    ],
+    [
+     "14 to 22 January",
+     "Micronesia, V6XG: 160 to 6 m, CW, SSB and digital"
+    ],
+    [
+     "19 to 22 January",
+     "Cocos (Keeling) Islands, VK9/OE3GEA: HF, CW"
+    ],
+    [
+     "23 to 29 January",
+     "Christmas Island, VK9/OE3GEA: HF, CW"
+    ]
+   ]
+  },
+  {
+   "p": "Plans like these often change, so check the list before you set an alarm."
+  }
+ ],
+ "order": 1
+}

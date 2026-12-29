@@ -1,0 +1,46 @@
+{
+ "slug": "hamfest-india-2026",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "local"
+ ],
+ "title": "Hamfest India draws a record 1,300 people",
+ "summary": "The 2026 convention at Surathkal, near Mangaluru, included a live contact with the International Space Station. Mumbai hosts next year.",
+ "source": "Mangalore Today and It's HAM Radio",
+ "source_date": "4 December 2026",
+ "links": [
+  [
+   "Mangalore Today",
+   "https://www.mangaloretoday.com/main/Record-1-300-delegates-attend-Hamfest-India-2026-at-NITK-Surathkal-Mumbai-to-host-2027-edition.html"
+  ],
+  [
+   "It's HAM Radio",
+   "https://itshamradio.com/hamfest-india-2026/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "India's annual amateur radio convention was its biggest yet, according to local reports."
+  },
+  {
+   "p": "About 1,300 registered delegates came to the National Institute of Technology Karnataka in Surathkal on 28 and 29 November 2026. The institute ran the event with the Mangalore Amateur Radio Club and the MIT HAM Club."
+  },
+  {
+   "h": "What was on"
+  },
+  {
+   "p": "The programme had nine invited talks, 29 paper presentations and 38 exhibition stalls. Rajesh Vagadia, VU2EXP, of AMSAT-India led a live contact with the International Space Station using a handheld transceiver and a portable Yagi."
+  },
+  {
+   "p": "There were contests too, including a Morse challenge, a VHF treasure hunt and a hidden beacon hunt on the beach."
+  },
+  {
+   "h": "Next year"
+  },
+  {
+   "p": "Mumbai was the only bidder and will host Hamfest India in 2027."
+  }
+ ],
+ "order": 5
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "region-3-disaster-committee",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "region3",
+  "emergency"
+ ],
+ "title": "Who looks after disaster communications in Region 3?",
+ "summary": "A regional committee prepares procedures and supports national coordinators. The emergency work itself stays with each country.",
+ "source": "IARU Region 3",
+ "source_date": "November 2024",
+ "links": [
+  [
+   "Duties of the Disaster Communications Committee chair",
+   "https://iaru-r3.org/wp-content/uploads/2024/08/R3-304-ToR-Disaster-Communications-Committee-Chair-Clean.pdf"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "IARU Region 3 brings together the national amateur radio societies of Asia and the Pacific. For disasters, it has a committee of its own."
+  },
+  {
+   "h": "What the committee does"
+  },
+  {
+   "p": "Its chair is asked to work out what help the region needs again and again, and to prepare checklists, procedures and packing lists. The chair also finds resources for regional or international help, and works with other regions through the IARU's international emergency coordinator."
+  },
+  {
+   "h": "Where national societies fit in"
+  },
+  {
+   "p": "The chair assists national disaster communications coordinators and keeps them informed. The document does not put those coordinators under the committee's command. In Sri Lanka, for example, the Radio Society of Sri Lanka ran the Cyclone Ditwah operation at the request of the country's own authorities."
+  },
+  {
+   "h": "Who chooses the chair"
+  },
+  {
+   "p": "The Region 3 conference, held every three years, appoints the chair, who must act for the region and not for one country. The next conference is in Bali in 2027. Notices in August and September 2026 were signed by the current chair, Ageng Aditya, YB1BTM, of Indonesia."
+  }
+ ],
+ "order": 7
+}

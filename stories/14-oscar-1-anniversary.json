@@ -1,0 +1,47 @@
+{
+ "slug": "oscar-1-anniversary",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "space",
+  "history"
+ ],
+ "title": "Sixty-five years since the first amateur satellite",
+ "summary": "OSCAR 1 went up on 12 December 1961, sent \"HI\" in Morse, and was heard by more than 570 amateurs.",
+ "source": "ARRL and AMSAT",
+ "source_date": "anniversary on 12 December 2026",
+ "links": [
+  [
+   "ARRL: 50th anniversary of OSCAR 1",
+   "https://www.arrl.org/news/50th-anniversary-of-oscar-1"
+  ],
+  [
+   "AMSAT history",
+   "https://www.amsat.org/amsat-history/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "Four years after Sputnik, a group of radio amateurs in California had a satellite of their own in orbit."
+  },
+  {
+   "p": "OSCAR 1 was launched from Vandenberg on 12 December 1961, sharing a rocket with a much larger American satellite. The name stands for Orbiting Satellite Carrying Amateur Radio."
+  },
+  {
+   "h": "A small signal, widely heard"
+  },
+  {
+   "p": "It ran on batteries, with a 140 milliwatt transmitter near 145 MHz. All it sent was \"HI\" in Morse, over and over. That was enough: more than 570 amateurs in 28 countries reported hearing it."
+  },
+  {
+   "p": "The satellite worked for about three weeks and burned up at the end of January 1962."
+  },
+  {
+   "h": "What came after"
+  },
+  {
+   "p": "AMSAT, the Radio Amateur Satellite Corporation, was formed in 1969 to carry on the work. Today a handheld radio and a small beam are enough to hear several amateur satellites, and the International Space Station too."
+  }
+ ],
+ "order": 4
+}

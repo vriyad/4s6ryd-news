@@ -1,0 +1,78 @@
+{
+ "slug": "emergency-frequencies-explained",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "emergency",
+  "region3"
+ ],
+ "title": "Explained: the five HF frequencies to keep clear in an emergency",
+ "summary": "Region 3 sets aside a centre of activity on five bands. Here is where they are and what to do when they are in use.",
+ "source": "IARU Region 3",
+ "source_date": "band plan of November 2024",
+ "links": [
+  [
+   "Region 3 band plan",
+   "https://iaru-r3.org/wp-content/uploads/2025/01/R3-004-Band-Plans-IARU-Region-3.pdf"
+  ],
+  [
+   "request after the Indonesian earthquake",
+   "https://www.iaru-r3.org/2026/request-to-keep-emergency-frequencies-clear-following-major-earthquake-in-indonesia/"
+  ],
+  [
+   "report of the Tokyo meeting",
+   "https://www.iaru-r3.org/2026/iaru-region-3-executive-committee-sets-regional-priorities-at-2026-annual-meeting/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "When a disaster cuts off normal communications, amateurs across Asia and the Pacific know where to listen first."
+  },
+  {
+   "h": "The five frequencies"
+  },
+  {
+   "steps": [
+    [
+     "80 metres",
+     "3600 kHz"
+    ],
+    [
+     "40 metres",
+     "7110 kHz"
+    ],
+    [
+     "20 metres",
+     "14300 kHz, used worldwide"
+    ],
+    [
+     "17 metres",
+     "18160 kHz"
+    ],
+    [
+     "15 metres",
+     "21360 kHz, used worldwide"
+    ]
+   ]
+  },
+  {
+   "p": "Each one covers 5 kHz either side, in any mode. The band plan gives emergency traffic priority over all other use, especially on these frequencies. National rules still come first."
+  },
+  {
+   "h": "How it works in practice"
+  },
+  {
+   "p": "On 15 August 2026, a magnitude 7.7 earthquake struck East Nusa Tenggara in Indonesia. Region 3 asked amateurs to keep 7.110 MHz clear, give emergency traffic absolute priority, and listen without transmitting unless they were asked to help."
+  },
+  {
+   "p": "That is a good rule for any emergency. Listen, stay off the frequency, and call only if you are asked or have urgent traffic."
+  },
+  {
+   "h": "One to check"
+  },
+  {
+   "p": "Region 3 approved an interim 40 metre plan in September 2026. Its report does not say whether 7110 kHz stays the same, so look for the published version."
+  }
+ ],
+ "order": 6
+}
