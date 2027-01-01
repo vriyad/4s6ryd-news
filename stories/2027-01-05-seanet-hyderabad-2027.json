@@ -1,0 +1,30 @@
+{
+ "slug": "seanet-hyderabad-2027",
+ "approved": true,
+ "urgent": false,
+ "topics": ["local", "history"],
+ "title": "SEANET meets in Hyderabad this April, and its story starts close to home",
+ "summary": "The 49th SEANET Convention runs from 16 to 18 April 2027. The net behind it is more than 60 years old, and its first net controller was a Sri Lankan amateur.",
+ "source": "DX India Foundation and SEANET history pages",
+ "source_date": "19 December 2026",
+ "links": [
+  ["Convention details and registration", "https://www.dxindia.in/seanet2026.html"],
+  ["Convention press release", "https://www.dxindia.in/press-release-seanet-2027.html"],
+  ["About SEANET", "https://seanetasia.net/about/"],
+  ["A visitor's account of SEANET 2024", "https://qrper.com/2024/11/michael-attends-seanet-2024-in-sri-lanka/"]
+ ],
+ "body": [
+  {"lead": "Tune to 14.320 MHz at 1200 UTC, which is 5.30 in the evening in Sri Lanka. That is the meeting place of SEANET, the South East Asia amateur radio network."},
+  {"h": "How it began"},
+  {"p": "SEANET's history page says a small group of hams in the region first met on the air on 29 November 1963. It also gives 1964 as the year the net was established. The aim was friendship between hams, and a way to pass emergency, medical and other urgent messages."},
+  {"p": "The same page names Paddy Gunasekara, 4S7PB, of Sri Lanka as the first net controller. He ran the net regularly from 1968 to 1974."},
+  {"h": "From the air to a yearly meeting"},
+  {"p": "About 30 amateurs came to the first convention, in Penang, Malaysia, in December 1971. SEANET has no permanent office. Each host country arranges its own event."},
+  {"p": "After Johor Bahru in 2019 there was a gap of five years. The 48th convention was then held in Negombo in October 2024, with the special event station 4S7SEA. One visitor counted 25 people there."},
+  {"h": "Hyderabad, 16 to 18 April 2027"},
+  {"p": "The 49th convention was first announced for Port Blair in the Andaman Islands. In November 2026 the organisers, the DX India Foundation and the SEANET Committee, moved it to Pragati Resorts in Hyderabad."},
+  {"p": "The plans include a fox hunt, DX talks, a disaster preparedness session and a live amateur television demonstration through the QO-100 satellite. The last day, 18 April, is World Amateur Radio Day. Delegates will also hear bids to host the 50th convention in 2028."},
+  {"p": "There is no registration fee, but delegates pay for their room and meals. The package for visitors from outside India is US$100 a person, including airport pickup. Places are limited to 450, and registration closes on 28 February 2027. Check the organisers' page before you book."}
+ ],
+ "order": 0
+}
