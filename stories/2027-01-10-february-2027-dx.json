@@ -1,0 +1,91 @@
+{
+ "slug": "february-2027-dx",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "upcoming"
+ ],
+ "title": "Coming up: Bhutan, Peter I and a busy February",
+ "summary": "A Bhutan station is planned from 23 February, and a team is heading for one of the rarest islands on the air.",
+ "source": "NG3K and DX-World",
+ "source_date": "1 January 2027",
+ "links": [
+  [
+   "Announced DX Operations",
+   "https://www.ng3k.com/misc/adxo.html"
+  ],
+  [
+   "DX-World: A52P Bhutan",
+   "https://www.dx-world.net/a52p-bhutan/"
+  ],
+  [
+   "3Y0L Peter I",
+   "https://3y0l.com"
+  ],
+  [
+   "DX-World: VK9WA Willis Island",
+   "https://www.dx-world.net/vk9wa-willis-island/"
+  ],
+  [
+   "DX-World: XU7X Cambodia",
+   "https://www.dx-world.net/xu7x-cambodia/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "For Sri Lanka, the nearest of the new stations is at the foot of the Himalayas. The hardest to reach is off Antarctica."
+  },
+  {
+   "p": "A52P is planned from Gelephu, in southern Bhutan. The operator, SP9FIH, has received a copy of the licence, and it includes 80 and 60 metres."
+  },
+  {
+   "p": "3Y0L is going to Peter I Island. The team has its Norwegian licence and plans to sail on 22 January. Its site hopes for late January on the air, while DX-World says the first two weeks of February. Weather and ice will decide."
+  },
+  {
+   "h": "Dates announced so far"
+  },
+  {
+   "steps": [
+    [
+     "16 to 23 January",
+     "UK bases on Cyprus, ZC4A: 160 to 10 m, CW, SSB and digital"
+    ],
+    [
+     "22 January to 3 February",
+     "Aruba, P44AA: 160 to 6 m, CW, SSB and digital"
+    ],
+    [
+     "Late January or February",
+     "Peter I Island, 3Y0L"
+    ],
+    [
+     "5 February to 7 May",
+     "Solomon Islands, H44MS: 80 to 10 m, mainly FT8"
+    ],
+    [
+     "10 to 18 February",
+     "Palau, T8KT: 160 to 6 m, CW, SSB and digital"
+    ],
+    [
+     "15 to 27 February",
+     "Somalia, 6O6X: 160 to 6 m, moonbounce and the QO-100 satellite"
+    ],
+    [
+     "23 February to 9 March",
+     "Bhutan, A52P: HF"
+    ],
+    [
+     "Until April or May",
+     "Willis Island, VK9WA: one operator, working there"
+    ]
+   ]
+  },
+  {
+   "p": "Further ahead, a team of 24 has a licence for XU7X from Koh Rong Island, Cambodia, from 13 to 23 November."
+  },
+  {
+   "p": "Plans change often, so check the list before you set an alarm."
+  }
+ ],
+ "order": 0
+}

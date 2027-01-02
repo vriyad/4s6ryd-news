@@ -1,0 +1,61 @@
+{
+ "slug": "hms-anderson",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "history",
+  "local"
+ ],
+ "title": "HMS Anderson: the secret listening station on a Colombo golf course",
+ "summary": "It had a ship's name but never went to sea. In the Second World War, operators at Narahenpita copied Japanese Morse signals.",
+ "source": "Roar Media, Bletchley Park and the Royal Navy Research Archive",
+ "source_date": "wartime history, 1942 to the 1950s",
+ "links": [
+  [
+   "Roar Media: history of the station",
+   "https://archive.roar.media/?p=98511"
+  ],
+  [
+   "Bletchley Park: a Wren's memories",
+   "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/2923.pdf"
+  ],
+  [
+   "Bletchley Park: a translator's notes",
+   "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/2086.pdf"
+  ],
+  [
+   "Clifford Dennison's memoir",
+   "https://royalnavyresearcharchive.org.uk/MEM_Clifford_Dennison.htm"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "The Royal Navy gave shore bases the names of ships. HMS Anderson was a group of huts on the Anderson golf course at Narahenpita, in Colombo."
+  },
+  {
+   "h": "From Singapore to Colombo"
+  },
+  {
+   "p": "British naval codebreakers left Singapore and reached Colombo in January 1942. They worked from a school building. In April, when Japanese carriers attacked Ceylon, most were moved on to Kilindini in Kenya."
+  },
+  {
+   "p": "They began to return in August 1943, and the golf course became their new home."
+  },
+  {
+   "h": "Inside the huts"
+  },
+  {
+   "p": "Roar Media's history describes a main receiving room with 100 positions, each operator following one Japanese channel. It puts the staff at 1,280 by 1944."
+  },
+  {
+   "p": "Many were Wrens, members of the Women's Royal Naval Service. One remembered being taken to work by bus and listening in four-hour shifts. Clifford Dennison, a Navy telegraphist, learned Japanese Morse in England before he was sent here in 1944. Translators in the same huts turned decoded naval messages into English."
+  },
+  {
+   "h": "After the war"
+  },
+  {
+   "p": "The station stayed in use after 1945. Ceylon's government asked for the land back in 1950, and Roar Media says the work moved to a new site at Perkar, near Trincomalee, in 1954. Accounts of the final closing differ."
+  }
+ ],
+ "order": 0
+}

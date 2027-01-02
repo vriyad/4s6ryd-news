@@ -1,0 +1,65 @@
+{
+ "slug": "oscar-7-still-working",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "space",
+  "history"
+ ],
+ "title": "The satellite that came back: OSCAR 7 is still working after 52 years",
+ "summary": "Launched in 1974 and silent from 1981, it was heard again in 2002. It still relays amateur signals when the sun is on it.",
+ "source": "AMSAT",
+ "source_date": "27 December 2026",
+ "links": [
+  [
+   "AMSAT bulletin ANS-361",
+   "https://www.amsat.org/ans-361-amsat-news-service-weekly-bulletins/"
+  ],
+  [
+   "AMSAT satellite status",
+   "https://status.amsat.org"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "Most satellites that go silent stay silent. This one started talking again 21 years later."
+  },
+  {
+   "p": "AMSAT-OSCAR 7, or AO-7, was launched on 15 November 1974. It worked for about seven years until its battery short-circuited in 1981, and that seemed to be the end."
+  },
+  {
+   "h": "A voice from 1974"
+  },
+  {
+   "p": "On 21 June 2002, the British amateur Pat Gowen, G3IOR, heard slow Morse near 145.97 MHz. It was AO-7. The failed battery had changed from a short circuit to an open one, so the solar panels could power the satellite directly."
+  },
+  {
+   "p": "That is how it runs today. It works in sunlight and switches off in shadow."
+  },
+  {
+   "h": "Who still uses it"
+  },
+  {
+   "p": "Many people do. In one week of December, 100 of 145 reports said it was heard. In July 2026, AMSAT reported a claimed distance record of 7,495 km for its Mode A."
+  },
+  {
+   "h": "How to listen"
+  },
+  {
+   "steps": [
+    [
+     "Mode A",
+     "send on 145.850 to 145.950 MHz, listen on 29.400 to 29.500 MHz"
+    ],
+    [
+     "Mode B",
+     "send near 432 MHz, listen near 145.95 MHz"
+    ]
+   ]
+  },
+  {
+   "p": "In long spells of sunlight a timer swaps between the two each day. To hear Mode A you need only an HF receiver for the 10 metre band and a pass overhead. If you transmit, use as little power as you can, because there is no working battery to help."
+  }
+ ],
+ "order": 0
+}

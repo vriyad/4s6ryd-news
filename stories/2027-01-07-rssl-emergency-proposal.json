@@ -1,0 +1,73 @@
+{
+ "slug": "rssl-emergency-proposal",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "emergency",
+  "local"
+ ],
+ "title": "What Sri Lanka's hams say they need before the next disaster",
+ "summary": "After Cyclone Ditwah, the Radio Society of Sri Lanka published a list of gaps and asked partners abroad to help fill them.",
+ "source": "Radio Society of Sri Lanka",
+ "source_date": "proposal of December 2025",
+ "links": [
+  [
+   "RSSL emergency communication proposal",
+   "https://rssl.lk/wp-content/uploads/2025/12/4.-EmComm-Proposal.pdf"
+  ],
+  [
+   "Radio Society of Sri Lanka",
+   "https://rssl.lk"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "Good will is not enough when the phones are down. You also need repeaters, batteries and trained people in the right places."
+  },
+  {
+   "p": "In December 2025 the Radio Society of Sri Lanka set out what it has and what is missing. The document asks IARU societies, emergency communication partners and donors for support."
+  },
+  {
+   "h": "The gaps"
+  },
+  {
+   "p": "The society runs VHF repeaters at Yatiyanthota, Pidurutalagala and Deniyaya, and another group, ARCSN, runs two at Padukka and Gammaduwa. At the time of writing, Deniyaya was out of service, which left the Southern and Uva provinces without coverage. The north and east also needed better coverage."
+  },
+  {
+   "h": "The shopping list"
+  },
+  {
+   "steps": [
+    [
+     "HF radios",
+     "10"
+    ],
+    [
+     "VHF/UHF base stations",
+     "15"
+    ],
+    [
+     "Handheld radios",
+     "30"
+    ],
+    [
+     "VHF repeaters",
+     "4, with duplexers"
+    ]
+   ]
+  },
+  {
+   "p": "It also asks for solar panels, batteries, generators and portable antennas."
+  },
+  {
+   "h": "More than equipment"
+  },
+  {
+   "p": "The society wants an amateur station at the Disaster Management Centre's headquarters, a place for amateur radio in national procedures, and two drills a year."
+  },
+  {
+   "p": "This is a proposal. It does not say that any of it has been agreed or paid for, and some details may have changed in the year since."
+  }
+ ],
+ "order": 0
+}

@@ -1,0 +1,53 @@
+{
+ "slug": "sela-snow-rescue",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "emergency",
+  "local"
+ ],
+ "title": "Snowbound near the Sela Tunnel: hams pass a call for help to the Indian Army",
+ "summary": "Fourteen travellers from West Bengal were stuck in heavy snow in Arunachal Pradesh. A radio club got word to the Army.",
+ "source": "Amateur Radio Newsline and India Observers",
+ "source_date": "1 January 2027 and 21 December 2026",
+ "links": [
+  [
+   "Amateur Radio Newsline report 2566",
+   "https://www.arnewsline.org/news/2026/12/30/amateur-radio-newsline-report-2566-for-friday-january-1st-2027"
+  ],
+  [
+   "India Observers report",
+   "https://indiaobservers.com/sela-pass-rescue-ham-radio/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "Sometimes the most useful thing a radio club has is a list of people to call."
+  },
+  {
+   "p": "On the evening of 18 December 2026, a vehicle carrying 14 people from West Bengal was stuck in snow near the Sela Tunnel, high in the mountains of Arunachal Pradesh. There were children and elderly people on board."
+  },
+  {
+   "h": "How word got out"
+  },
+  {
+   "p": "News of the group reached a member of the West Bengal Radio Club. The club's secretary, Ambarish Nag Biswas, VU2JFA, then contacted the Indian Army with the details."
+  },
+  {
+   "p": "Soldiers took the travellers to an Army camp at Baisakhi, where they were treated for the cold. All 14 came through safely."
+  },
+  {
+   "h": "Where the reports differ"
+  },
+  {
+   "p": "One report says a passenger contacted an amateur operator. The other says a relative did. They also disagree on whether the vehicle was a bus or a van, and how it was freed. Neither says that the call for help itself went out by amateur radio."
+  },
+  {
+   "h": "The lesson"
+  },
+  {
+   "p": "What counted here was a network of people who know each other and know which authority to ring. A club can build that long before it is needed."
+  }
+ ],
+ "order": 0
+}

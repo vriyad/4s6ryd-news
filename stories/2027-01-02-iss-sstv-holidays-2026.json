@@ -1,0 +1,66 @@
+{
+ "slug": "iss-sstv-holidays-2026",
+ "approved": true,
+ "urgent": true,
+ "topics": [
+  "space"
+ ],
+ "title": "The space station is sending pictures until 8 January",
+ "summary": "Slow-scan television from the ISS is on 437.550 MHz. A receiver, a simple antenna and a phone can be enough to catch a picture.",
+ "source": "ARISS",
+ "source_date": "event from 31 December 2026 to 8 January 2027",
+ "links": [
+  [
+   "ARISS: SSTV events",
+   "https://www.ariss.org/upcoming-sstv-events.html"
+  ],
+  [
+   "ARISS SSTV gallery",
+   "https://ariss-usa.org/ARISS_SSTV/"
+  ],
+  [
+   "SARTS: receiving SSTV from the ISS",
+   "https://www.sarts.org.sg/presentations-quarterly-meeting-nov-2026/"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "The International Space Station is sending still pictures by amateur radio over the new year, and you need no licence to receive them."
+  },
+  {
+   "p": "ARISS, the group that runs amateur radio on the station, calls this series \"Holidays 2026\". It began on 31 December. It is due to end on Friday 8 January at 16:30 UTC, which is 10 at night in Sri Lanka."
+  },
+  {
+   "h": "What to set"
+  },
+  {
+   "steps": [
+    [
+     "Frequency",
+     "437.550 MHz, FM"
+    ],
+    [
+     "Picture mode",
+     "Robot 36"
+    ],
+    [
+     "Timing",
+     "36 seconds of picture, then two minutes of silence"
+    ]
+   ]
+  },
+  {
+   "h": "How to try it"
+  },
+  {
+   "p": "Use a satellite tracking app to find a pass that climbs high over your home. The signal moves with Doppler shift, so start slightly above the frequency and step down as the station goes by. Feed the sound to an SSTV decoding app, or record it and decode it later."
+  },
+  {
+   "p": "Send a picture you received to the ARISS gallery and you can ask for a certificate. Hams in Singapore heard a talk on receiving these pictures at their society's November meeting."
+  },
+  {
+   "p": "Transmissions from the station can stop without much notice, so if one pass is silent, try another."
+  }
+ ],
+ "order": 0
+}

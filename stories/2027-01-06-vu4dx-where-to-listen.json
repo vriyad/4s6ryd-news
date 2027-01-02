@@ -1,0 +1,85 @@
+{
+ "slug": "vu4dx-where-to-listen",
+ "approved": true,
+ "urgent": false,
+ "topics": [
+  "local",
+  "upcoming"
+ ],
+ "title": "VU4DX is due on the air on 9 January: where to listen and where to call",
+ "summary": "The Andaman Islands team has published its frequencies. It will work split, so call above its frequency and never on it.",
+ "source": "DX India Foundation",
+ "source_date": "31 December 2026 and 1 January 2027",
+ "links": [
+  [
+   "VU4DX band plan",
+   "https://www.dxindia.in/press-release-vu4dx-bandplan.html"
+  ],
+  [
+   "VU4DX station page",
+   "https://www.dxindia.in/vu4dx-station.html"
+  ],
+  [
+   "Shipment and schedule",
+   "https://www.dxindia.in/press-release-vu4dx-shipment.html"
+  ],
+  [
+   "The four young operators",
+   "https://www.dxindia.in/press-release-vu4dx-youth.html"
+  ]
+ ],
+ "body": [
+  {
+   "lead": "About 400 kg of radio equipment is on its way to Port Blair. If all goes to plan, VU4DX will be on the air from 9 to 17 January."
+  },
+  {
+   "p": "The first operators are due on the morning of 8 January. The team has eleven, and four of them are young operators."
+  },
+  {
+   "h": "Where they plan to transmit"
+  },
+  {
+   "steps": [
+    [
+     "40 metres",
+     "CW 7024, SSB 7170, FT8 7066 kHz"
+    ],
+    [
+     "20 metres",
+     "CW 14024, SSB 14190, FT8 14090 kHz"
+    ],
+    [
+     "17 metres",
+     "CW 18079, SSB 18130, FT8 18095 kHz"
+    ],
+    [
+     "15 metres",
+     "CW 21024, SSB 21290, FT8 21090 kHz"
+    ],
+    [
+     "10 metres",
+     "CW 28024, SSB 28490, FT8 28090 kHz"
+    ]
+   ]
+  },
+  {
+   "p": "The full plan covers 160 to 6 metres. Any of these can move up or down."
+  },
+  {
+   "h": "Where to call"
+  },
+  {
+   "p": "Split working means they transmit on one frequency and listen on others. On CW, call 1 to 3 kHz up. On SSB, call 5 to 10 kHz up, and spread out, because that is a range and not one spot."
+  },
+  {
+   "p": "On FT8, check which style is in use. The plan is Fox and Hound on 40 and 30 metres, and either that or SuperFox from 20 to 10 metres. SuperFox needs WSJT-X version 2.7.0 or later."
+  },
+  {
+   "p": "Most of all, listen first. Make sure you can hear them, and follow what the operator asks for."
+  },
+  {
+   "p": "Check that your own licence covers a frequency before you call."
+  }
+ ],
+ "order": 0
+}
